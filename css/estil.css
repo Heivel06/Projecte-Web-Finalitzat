@@ -1,0 +1,112 @@
+* {
+  box-sizing: border-box;
+  font-family: Verdana;
+  color: #222;
+}
+
+body {
+  margin: 0;
+  background-color: white;
+}
+
+.cap {
+  background-color: #e5e5e5;
+  padding: 20px;
+  border-bottom: 1px solid #999;
+}
+
+.cap h1 {
+  color: #008000;
+  margin: 0;
+}
+
+.cap p {
+  color: #222;
+  margin-top: 5px;
+}
+
+.menu {
+  float: left;
+  width: 20%;
+  padding: 35px 10px;
+  text-align: left;
+}
+
+.menu a {
+  background-color: #008000;
+  padding: 10px;
+  margin-top: 8px;
+  display: block;
+  width: 100%;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.menu a:hover {
+  background-color: #005500;
+}
+
+.main {
+  float: left;
+  width: 60%;
+  padding: 35px 35px;
+}
+
+.main h2 {
+  color: #008000;
+}
+
+.main p {
+  color: #222;
+  font-size: 15px;
+}
+
+.right {
+  float: left;
+  width: 20%;
+  padding: 60px 20px;
+  text-align: left;
+}
+
+.right h2,
+.right h3 {
+  color: #008000;
+}
+
+.right p {
+  color: #222;
+  font-size: 14px;
+}
+
+.right img {
+  width: 100%;
+  margin-bottom: 25px;
+}
+
+.peu {
+  clear: both;
+  background-color: #dcdcdc;
+  text-align: center;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.peu p,
+.peu a {
+  color: #222;
+}
+
+.peu h2 {
+  color: #008000;
+  margin: 0;
+}
+
+@media only screen and (max-width: 620px) {
+  .menu,
+  .main,
+  .right {
+    width: 100%;
+    padding: 10px;
+  }
+}
